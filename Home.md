@@ -56,7 +56,7 @@ def is_leap_year(year):
         return False
 ```
 
-*  Calendarモジュールを使う場合 (Pythonなら、If文で書かなくてもモジュールありそうじゃない？Calendarと入力してみよう)
+*  calendarモジュールを使う場合 (Pythonなら、If文で書かなくてもモジュールありそうじゃない？Calendarと入力してみよう)
 ```
 from calendar import isleap
 
@@ -71,6 +71,7 @@ else:
 
 
 ## 実際の業務するときや本格的なコードを書くとき 電卓アプリ
+`npm run serve-web`
 Codespacesでのデモを推奨
 ### 四則演算以外の機能を追加しよう。四則演算以外は、何かモジュールを使う必要があるな。
 `src/common/stores/CalculatorStore.js:207`
