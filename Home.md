@@ -11,8 +11,9 @@
 
 
 ## 簡単な例 FizzBuzz
-NeoVimで行う場合、`:Copilot config`を入力する必要がある場合がある。
-そのほかコマンド: `:Copilot enable`, `:Copilot status`
+NeoVimで行う場合、`:Copilot config`を入力する必要がある場合がある。  
+そのほかコマンド: `:Copilot enable`, `:Copilot status`  
+VPNは切っておくこと！Copilotの通信をはじいてしまうことがある。特に、WSL経由だと。
 
 ### FizzBuzz.py
 `nvim fizzbuzz.py`
@@ -51,6 +52,7 @@ else:
 
 
 ## 実際の業務するときや本格的なコードを書くとき 電卓アプリ
+Codespacesでのデモを推奨
 ### 四則演算以外の機能を追加しよう。四則演算以外は、何かモジュールを使う必要があるな。
 `src/common/stores/CalculatorStore.js:207`
 
