@@ -40,6 +40,10 @@ def fizzbuzz(n):
         return 'Buzz'
     else:
         return n
+
+if __name__ == '__main__':
+    for i in range(1, 101):
+        print(fizzbuzz(i))
 ```
 
 ### うるう年判定
