@@ -30,6 +30,18 @@ VPNは切っておくこと！Copilotの通信をはじいてしまうことが�
 # 1から20までの数字を出力する
 ```
 
+```
+def fizzbuzz(n):
+    if n % 3 == 0 and n % 5 == 0:
+        return 'FizzBuzz'
+    elif n % 3 == 0:
+        return 'Fizz'
+    elif n % 5 == 0:
+        return 'Buzz'
+    else:
+        return n
+```
+
 ### うるう年判定
 *  if文で書く場合
 ```
