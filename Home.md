@@ -9,6 +9,9 @@
 
 ***
 
+WSL, Codespaces, VS Code等を事前に立ち上げておく。  
+電卓アプリでCodespacesを使う場合は、
+「Codespasesでデモを行いたいが、立ち上げに少し時間を要するので、まずは簡単な例を、ローカル環境、NeoVimでお見せする」
 
 ## 簡単な例 FizzBuzz
 NeoVimで行う場合、`:Copilot config`を入力する必要がある場合がある。  
